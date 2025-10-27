@@ -1,0 +1,15 @@
+{
+    "class_of_travel": "3AC",
+    "quota": "General",
+    "train_type": "Superfast",
+    "booking_channel": "Web",
+    "source_station": "DELHI",
+    "destination_station": "MUMBAI",
+    "travel_distance": 1400.0,
+    "num_passengers": 2,
+    "lead_time_days": 15,
+    "wl_position_num": null,
+    "seat_availability": 45,
+    "number_of_stations": 12,
+    "travel_time": 960
+}
